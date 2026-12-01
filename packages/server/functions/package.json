@@ -20,7 +20,7 @@
     "firebase-functions": "^7.4.0"
   },
   "devDependencies": {
-    "@tsconfig/node22": "^22.0.6",
+    "@tsconfig/node22": "^22.0.7",
     "@types/node": "^22.20.5",
     "typescript": "^6.0.3"
   }
