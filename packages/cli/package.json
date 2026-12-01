@@ -25,7 +25,7 @@
   "dependencies": {
     "@abraham/firebase-wif": "^0.2.1",
     "ajv": "^8.20.0",
-    "commander": "^15.0.0",
+    "commander": "^15.1.0",
     "firebase-admin": "^14.5.0"
   },
   "devDependencies": {
