@@ -34,7 +34,7 @@ jobs:
         env:
           HB_DEMO: ${{ vars.HB_DEMO }}
       # `./hb setup-github` sets these variables. See docs/tutorials/04-deploy.md.
-      - uses: abraham/firebase-wif@v0.2.1
+      - uses: abraham/firebase-wif@v0.3.1
         with:
           workload_identity_provider: '${{ vars.FIREBASE_WIF_PROVIDER }}'
           service_account: '${{ vars.FIREBASE_WIF_SERVICE_ACCOUNT }}'
