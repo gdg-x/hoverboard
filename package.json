@@ -50,7 +50,7 @@
     "@eslint/markdown": "^8.0.3",
     "@types/node": "^22.20.5",
     "@vitest/eslint-plugin": "^1.6.28",
-    "concurrently": "^10.0.6",
+    "concurrently": "^10.0.7",
     "eslint": "^10.13.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-import-resolver-typescript": "^4.4.5",
