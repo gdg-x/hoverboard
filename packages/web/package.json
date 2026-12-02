@@ -33,7 +33,7 @@
     "@lit-labs/observers": "^2.1.0",
     "@lit/localize": "^0.12.2",
     "@reduxjs/toolkit": "^2.15.0",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "firebase": "^13.4.0",
     "lit": "^3.3.3",
     "marked": "^18.3.0",
