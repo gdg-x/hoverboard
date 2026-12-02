@@ -67,7 +67,7 @@
     "@types/nunjucks": "^3.2.6",
     "@webcomponents/template-shadowroot": "^0.2.1",
     "ajv": "^8.20.0",
-    "astro": "^7.4.7",
+    "astro": "^7.4.13",
     "axe-core": "^4.14.1",
     "firebase-admin": "^14.5.1",
     "fontkitten": "^1.0.3",
