@@ -23,10 +23,10 @@
     "config:validate": "tsx src/index.ts config validate"
   },
   "dependencies": {
-    "@abraham/firebase-wif": "^0.2.1",
+    "@abraham/firebase-wif": "^0.3.1",
     "ajv": "^8.20.0",
     "commander": "^15.1.0",
-    "firebase-admin": "^14.5.0"
+    "firebase-admin": "^14.5.1"
   },
   "devDependencies": {
     "@tsconfig/node22": "^22.0.6",
