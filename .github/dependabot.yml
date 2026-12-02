@@ -49,3 +49,6 @@ updates:
       jsdom:
         patterns:
           - 'jsdom'
+      tsconfig:
+        patterns:
+          - '@tsconfig*'
