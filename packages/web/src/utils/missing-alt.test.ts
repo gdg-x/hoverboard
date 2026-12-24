@@ -1,4 +1,4 @@
-import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it } from 'vitest';
 import { highlightMissingAlt, missingAlt } from './missing-alt';
 
 const rules = () =>
@@ -12,13 +12,8 @@ describe('missingAlt', () => {
 });
 
 describe('highlightMissingAlt', () => {
-  // JSDOM has no `adoptedStyleSheets`.
-  beforeEach(() => {
-    document.adoptedStyleSheets = [];
-  });
-
   afterEach(() => {
-    delete (document as Partial<Document>).adoptedStyleSheets;
+    document.adoptedStyleSheets = [];
   });
 
   it('turns the outline on in red, for components and the page itself', () => {
@@ -29,7 +24,7 @@ describe('highlightMissingAlt', () => {
         /^:root \{.*--hb-missing-alt-outline: var\(--hb-missing-alt-width\) solid var\(--hb-color-error\);/,
       ),
       expect.stringMatching(
-        /^img:not\(\[alt\]\),\s+img\[alt=''\] \{ outline: var\(--hb-missing-alt-outline/,
+        /^img:not\(\[alt\]\),\s+img\[alt=""\] \{ outline: var\(--hb-missing-alt-outline/,
       ),
     ]);
   });

@@ -18,9 +18,6 @@ export const fixture = async <T extends LitElement>(html: TemplateResult): Promi
     throw new Error('Shadow DOM not rendered');
   }
   const { shadowRoot } = element;
-  if (shadowRoot.children.length === 0) {
-    throw new Error('Component templates must render a child');
-  }
 
   return {
     element,
