@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import loadScript from 'astro/runtime/client/load.prebuilt.js';
+import loadScript from '@astrojs/runtime/client/load.prebuilt.js';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   csp,
