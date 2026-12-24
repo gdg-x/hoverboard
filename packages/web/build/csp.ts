@@ -2,13 +2,9 @@ import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { getDefaultClientDirectives } from '@astrojs/runtime/_internal/core/client-directive/default.js';
+import islandScript from '@astrojs/runtime/_internal/server/astro-island.prebuilt.js';
 import type { AstroIntegration } from 'astro';
-import idleScript from 'astro/runtime/client/idle.prebuilt.js';
-import loadScript from 'astro/runtime/client/load.prebuilt.js';
-import mediaScript from 'astro/runtime/client/media.prebuilt.js';
-import onlyScript from 'astro/runtime/client/only.prebuilt.js';
-import visibleScript from 'astro/runtime/client/visible.prebuilt.js';
-import islandScript from 'astro/runtime/server/astro-island.prebuilt.js';
 
 /** The directives that `security.csp` in site.json can add sources to. */
 export const CSP_DIRECTIVES = [
@@ -135,14 +131,7 @@ export const inlineScripts = (html: string): { content: string; inHead: boolean 
 };
 
 // Astro renders these in the body, before the first island that needs them.
-const ASTRO_SCRIPTS = new Set<string>([
-  islandScript,
-  idleScript,
-  loadScript,
-  mediaScript,
-  onlyScript,
-  visibleScript,
-]);
+const ASTRO_SCRIPTS = new Set<string>([islandScript, ...getDefaultClientDirectives().values()]);
 
 const CHARSET = '<meta charset="utf-8">';
 
