@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@abraham/remotedata": "2.0.0",
-    "@fontsource-variable/caveat": "^5.3.0",
+    "@fontsource-variable/caveat": "^6.0.0",
     "@fontsource-variable/inter": "^5.3.0",
     "@fontsource-variable/jetbrains-mono": "^5.3.0",
     "@fontsource-variable/jost": "^5.3.0",
