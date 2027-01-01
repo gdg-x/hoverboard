@@ -80,7 +80,7 @@
     "rollup-plugin-copy": "^3.5.0",
     "satori": "^0.63.2",
     "shadow-dom-testing-library": "^1.14.2",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "svgo": "^4.1.0",
     "typescript": "^6.0.3",
     "vite": "^8.3.8",
