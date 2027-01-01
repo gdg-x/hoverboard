@@ -11,7 +11,7 @@ workflows:
         - 'abraham/firebase-wif@v0.3.1'
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.1.0'
-        - 'firebaseextended/action-hosting-deploy@v0.11.0'
+        - 'firebaseextended/action-hosting-deploy@v0.12.0'
     '.github/workflows/deploy.yaml':
         - 'abraham/firebase-wif@v0.3.1'
         - 'actions/checkout@v7.0.1'
@@ -79,9 +79,9 @@ dependencies:
         commit: 'sha1-66e72920af32222769c386d81f89656ebcb6d6d5'
         owner_id: 4038316
         repo_id: 220418983
-    'firebaseextended/action-hosting-deploy@v0.11.0':
-        ref: 'v0.11.0'
-        commit: 'sha1-500ac625ca2dd40cbd15f7659af953801858032a'
+    'firebaseextended/action-hosting-deploy@v0.12.0':
+        ref: 'v0.12.0'
+        commit: 'sha1-29553fc0f0df023a63adbadd02d89f8e4011932a'
         owner_id: 42357678
         repo_id: 290288569
     'github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066':
