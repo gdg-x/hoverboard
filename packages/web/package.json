@@ -65,7 +65,7 @@
     "@testing-library/jest-dom": "^8.0.0",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^22.20.8",
-    "@types/nunjucks": "^3.2.6",
+    "@types/nunjucks": "^3.2.7",
     "@webcomponents/template-shadowroot": "^0.2.1",
     "ajv": "^8.20.0",
     "astro": "^7.5.3",
