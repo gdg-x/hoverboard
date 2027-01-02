@@ -28,7 +28,7 @@
     "@fontsource-variable/jost": "^5.3.0",
     "@fontsource-variable/literata": "^5.3.0",
     "@fontsource-variable/oswald": "^5.3.0",
-    "@fontsource-variable/unbounded": "^5.3.0",
+    "@fontsource-variable/unbounded": "^6.0.0",
     "@justinribeiro/lite-youtube": "^1.9.0",
     "@lit-labs/observers": "^2.1.0",
     "@lit/localize": "^0.12.2",
