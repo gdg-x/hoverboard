@@ -49,7 +49,7 @@
     "@eslint/json": "^2.1.2",
     "@eslint/markdown": "^9.1.0",
     "@types/node": "^22.20.8",
-    "@vitest/eslint-plugin": "^1.6.28",
+    "@vitest/eslint-plugin": "^1.6.29",
     "concurrently": "^10.1.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
