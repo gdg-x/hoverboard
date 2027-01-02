@@ -46,7 +46,7 @@
     "@astrojs/runtime": "^0.1.5",
     "@astrojs/sitemap": "^3.7.8",
     "@awesome.me/astro-lit": "^5.0.4",
-    "@babel/core": "^8.1.3",
+    "@babel/core": "^8.1.9",
     "@babel/plugin-proposal-decorators": "^8.0.2",
     "@capsizecss/core": "^4.1.3",
     "@capsizecss/metrics": "^4.5.0",
