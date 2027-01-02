@@ -76,7 +76,7 @@
     "jsdom": "^31.3.0",
     "lit-analyzer": "^2.0.3",
     "nunjucks": "^3.2.4",
-    "playwright": "^1.65.1",
+    "playwright": "^1.66.1",
     "rollup-plugin-copy": "^3.5.0",
     "satori": "^0.63.2",
     "shadow-dom-testing-library": "^1.14.2",
