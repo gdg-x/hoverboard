@@ -40,6 +40,9 @@ updates:
       firebase:
         patterns:
           - '*firebase*'
+      fontsource:
+        patterns:
+          - '@fontsource/*'
       typescript:
         patterns:
           - 'typescript'
