@@ -78,7 +78,7 @@
     "nunjucks": "^3.2.4",
     "playwright": "^1.66.1",
     "rollup-plugin-copy": "^3.5.0",
-    "satori": "^0.63.2",
+    "satori": "^0.67.1",
     "shadow-dom-testing-library": "^1.14.2",
     "sharp": "^0.35.6",
     "svgo": "^4.1.0",
