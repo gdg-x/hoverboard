@@ -43,6 +43,7 @@ updates:
       fontsource:
         patterns:
           - '@fontsource/*'
+          - '@fontsource-variable/*'
       typescript:
         patterns:
           - 'typescript'
