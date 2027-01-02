@@ -15,7 +15,7 @@
     "@firebase/rules-unit-testing": "^6.0.0",
     "@tsconfig/node22": "^22.0.8",
     "@types/node": "^22.20.8",
-    "firebase": "^13.4.0",
+    "firebase": "^13.5.1",
     "jest-dev-server": "^11.0.0",
     "typescript": "^6.0.3"
   },
